@@ -1,0 +1,4 @@
+pip install pillow
+pip install imagehash
+pip install pillow-heif
+pip install pathlib
