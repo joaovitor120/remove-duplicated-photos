@@ -4,6 +4,7 @@ import imagehash
 import shutil
 from pillow_heif import register_heif_opener
 
+
 register_heif_opener()
 images_folder_path = "C:/Users/jvbin/OneDrive/Imagens/Imagens da Câmera"
 os.chdir(images_folder_path)
